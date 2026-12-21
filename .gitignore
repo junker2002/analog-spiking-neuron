@@ -1,0 +1,61 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+*.egg-info/
+.pytest_cache/
+
+# ---------- Vivado / Vitis ----------
+# Commit sources (rtl/, tb/, constraints/) and the build.tcl script, not generated projects
+fpga/vivado/*/
+!fpga/vivado/*.tcl
+*.jou
+*.log
+*.str
+*.backup.*
+.Xil/
+*.cache/
+*.hw/
+*.runs/
+*.sim/
+*.ip_user_files/
+*.gen/
+*.srcs/
+*.xpr
+*.wdb
+*.pb
+webtalk*
+xsim.dir/
+vivado_pid*.zip
+# Vitis / SDK workspaces
+fpga/sw/.metadata/
+fpga/sw/*/Debug/
+fpga/sw/*/Release/
+_ide/
+*.xsa
+# Bitstreams: keep only release copies in a tagged release, not in git
+*.bit
+*.bin
+
+# ---------- LTspice ----------
+*.raw
+*.op.raw
+*.net
+*.log
+*.plt
+*.fft
+
+# ---------- ngspice / SKY130 ----------
+*.spice.raw
+sky130/**/simulation/
+
+# ---------- OS / editors ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp

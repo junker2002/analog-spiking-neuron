@@ -58,7 +58,7 @@ An analog **leaky integrate-and-fire (LIF) neuron** built from discrete parts on
 
 Progress:
 
-- [ ] Phase 1: Python model
+- [x] Phase 1: Python model ([results](model/README.md))
 - [ ] Phase 2: LTspice design
 - [ ] Phase 3: FPGA logic
 - [ ] Phase 4: Breadboard build
